@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-12-08T02:56:35.811585Z",
+  "_captured_run_id": "r_d1417db548fd417ab1bf68654f5afb33",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: 3 records were read from the infile EXAM.",
+    "NOTE: The data set WORK.WORK has 3 observations and 2368 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
