@@ -1,0 +1,1 @@
+{"bundle":"t001_nhanes3_exam_setup","source_file":"DataPreparation/02231-0002-Setup.sas","source_blob_sha":"d9836d33dc9c167b1a27f0cc0d4dfc5f95d796a6","source_commit":"17e6d994e252a0df390e8c76268406723289ec0a","notes":"ICPSR NHANES III exam-file loader; only the FILENAME path was changed to exam.dat, which the autoexec fills with 3 small fixed-width mock records."}
